@@ -6,7 +6,7 @@ En suivant les étapes suivantes, vous serez en mesure de créer votre propre GP
 
 Pour commencer, vous devez vous procurer les composants et le matériel nécessaire !
 
-Vous trouverez [ici](TrackSense.md) la liste des composants nécessaires ainsi que les étapes pour souder les composants et assembler votre TrackSense. 
+Vous trouverez [ici](./TrackSense.md) la liste des composants nécessaires ainsi que les étapes pour souder les composants et assembler votre TrackSense. 
 
 ## 2-Application embarquée
 
