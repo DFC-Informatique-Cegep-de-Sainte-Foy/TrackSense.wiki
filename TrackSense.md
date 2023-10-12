@@ -81,4 +81,4 @@ Pour réussir l'assemblage, veuillez suivre les instructions suivantes:
 
 ## La suite !
 
-Vous pouvez maintenant passer à l'installation de l'application embarquée dans votre TrackSense ! [Let's Go !](./Home.md#2-application-embarquée)
+Vous pouvez maintenant passer à l'installation de l'application embarquée dans votre TrackSense ! [Let's Go !](./Home#2-application-embarquée)
