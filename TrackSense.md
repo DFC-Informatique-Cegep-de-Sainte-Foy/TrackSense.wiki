@@ -1,6 +1,6 @@
 ## Liste des composants
 
-Le détail des composants est [disponible ici](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/tree/main/Composants)
+Vous trouverez ci-dessous la liste exhaustive des composants nécessaires. Cependant, si vous voulez plus de détails sur chaque composant, vous pouvez les trouver [ici](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/tree/main/Composants).
 
 - 1 Lilygo T-SIM7000G 16MB
 - 1 Accéléromètre GY-87
@@ -30,6 +30,8 @@ Le détail des composants est [disponible ici](https://github.com/DFC-Informatiq
 
 ## Soudure des composants
 
+
+## Impression de votre boitier
 
 
 ## Assemblage
