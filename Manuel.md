@@ -18,16 +18,56 @@ Votre TrackSense peut faire bien des choses ! Vous trouverez ici comment il fonc
 
 ## Présentation des différentes pages
 
+L'écran vous affichera divers informations.
+
+- La page d'initialisation ![initialisation]()
+- La page d'accueil ![accueil]()
+- La page du trajet en cours ![trajet en cours]()
+- La page des statistiques du trajet en cours  ![stats trajet en cours]()
+- La page des statistiques en fin de trajet  ![stats fin trajet]()
+
+Une page ne s'affiche que si le TrackSense est dans l'état qui correspond (exemple : la page du trajet en cours ne s'affiche pas s'il n'y a pas de trajet en cours).
 
 ## Fonctionnement des boutons
 
+Les boutons intéragissent de manières différentes en fonction de différentes combinaisons :
+ - Bouton 1 court : Changement de page vers le haut
+ - Bouton 2 court : Changement de page vers le bas
+ - Bouton 1 long (2 secondes) : Démarrage d'un trajet - Arrêt d'un trajet
+ - Bouton 2 long (2 secondes) : Pause d'un trajet - Reprise d'un trajet
+ - Boutons 1 et 2 court : 
+ - Boutons 1 et 2 long (2 secondes) : 
+
+Pour confirmer la pression courte d'un bouton, vous entendrez un bip.
+Pour confirmer la pression longue d'un bouton, vous entendrez un second bip. 
 
 ## Faire un trajet
 
+Voici les étapes à suivre pour démarrer l'enregitrement d'un trajet
+
 ### Démarrer un trajet
+
+Lorsqu'il n'y a pas de trajet en cours, il est possible de démarrer un nouveau trajet en effectuant une pression longue sur le bouton 1. 
+Le GPS s'active et un fichier pour l'enregistrement des points est créé dans la carte microSD. De plus, la puissance du Bluetooth est réduite pour augmenter l'autonomie de la batterie.
 
 ### En cours de trajet
 
+Pendant votre trajet, vous pouvez afficher les pages suivantes en appuyant sur les boutons 1 ou 2 :
+- Accueil
+- Trajet en cours
+- Statistiques du trajet
+
+Pendant votre trajet, les coordonnées GPS sont enregistrées toutes les secondes dans le fichier de la carte microSD. Pour qu'un point soit accepté, il doit être distant d'au moins 10m du précédent.
+
 ### Terminer un trajet
 
+Pour terminer un trajet, vous pouvez effectuer à tout moment un appui long sur le bouton 1. Une page récapitulative de votre trajet s'affiche alors temporairement. Vous êtes ensuite rediriger vers la page d'accueil. 
+Un second fichier est créé sur la carte microSD comportant les statistiques du trajet. 
+
 ### Enregistrer un trajet
+
+Pour qu'un trajet s'enregistre dans votre base de données, vous devez être connecté à l'application mobile. 
+Le trajet sera envoyé automatiquement à l'application mobile.
+Si vous avez plusieurs trajets dans la carte microSD, ils seront envoyés les uns à la suite des autres.
+
+## Mode veille
