@@ -17,7 +17,7 @@ En suivant les étapes suivantes, vous serez en mesure de créer votre propre GP
 > Félicitations ! Vous pouvez maintenant utiliser votre TrackSense !
 > Cependant, il est intéressant de pouvoir garder vos données.
 > Celles-ci sont sauvegardées dans votre base de données. Mais pas de panique !
-> Vous trouverez toutes les étapes détaillées [ici](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_ServeurWeb).
+> Vous trouverez toutes les étapes détaillées [ici](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_ServeurWeb/wiki).
 
 ## 4. Application mobile
 
