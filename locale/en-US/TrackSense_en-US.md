@@ -23,10 +23,10 @@ Below is the comprehensive list of necessary components. However, if you want mo
 - 2 M2 4mm Screws
 - 4 M2 Self-Locking Lock Nuts
 
-> ![Components1](../../Images/Composants/Composants_1.jpg)
-> ![Components2](../../Images/Composants/Composants_2.jpg)
-> ![Components3](../../Images/Composants/Composants_3.jpg)
-> ![Components4](../../Images/Composants/Composants_4.jpg)
+> ![Components1](./Images/Composants/Composants_1.jpg)
+> ![Components2](./Images/Composants/Composants_2.jpg)
+> ![Components3](./Images/Composants/Composants_3.jpg)
+> ![Components4](./Images/Composants/Composants_4.jpg)
 
 ## Soldering of Components
 
@@ -39,44 +39,44 @@ Once you have your components soldered and your case printed, you can assemble y
 To successfully assemble it, please follow the instructions below:
 
 1. Install the threaded inserts in the designated locations.
-   > ![Inserts](../../Images/Photos_assemblage/)
+   > ![Inserts](./Images/Photos_assemblage/)
 
 2. Position the straps.
-   > ![Straps](../../Images/Photos_assemblage/Sangles.jpg)
+   > ![Straps](./Images/Photos_assemblage/Sangles.jpg)
 
 3. Attach the GPS antenna.
-   > ![GPS](../../Images/Photos_assemblage/Antenne_GPS.jpg)
+   > ![GPS](./Images/Photos_assemblage/Antenne_GPS.jpg)
 
 4. Attach the LTE antenna.
-   > ![LTE](../../Images/Photos_assemblage/Antenne_LTE.jpg)
+   > ![LTE](./Images/Photos_assemblage/Antenne_LTE.jpg)
 
 5. Insert the buzzer and secure it.
-   > ![Buzzer](../../Images/Photos_assemblage/Buzzer.jpg)
+   > ![Buzzer](./Images/Photos_assemblage/Buzzer.jpg)
 
 6. Position the Lilygo and connect the antennas (don't forget the battery).
-   > ![Lilygo](../../Images/Photos_assemblage/Lilygo0.jpg)
-   > ![Lilygo](../../Images/Photos_assemblage/Lilygo1.jpg)
-   > ![Lilygo](../../Images/Photos_assemblage/Lilygo2.jpg)
+   > ![Lilygo](./Images/Photos_assemblage/Lilygo0.jpg)
+   > ![Lilygo](./Images/Photos_assemblage/Lilygo1.jpg)
+   > ![Lilygo](./Images/Photos_assemblage/Lilygo2.jpg)
 
 7. Connect the PCB to the Lilygo.
-   > ![PCB](../../Images/Photos_assemblage/PCB.jpg)
+   > ![PCB](./Images/Photos_assemblage/PCB.jpg)
 
 8. Verify the power button, microSD card slot, and USB-C port.
-   > ![Power](../../Images/Photos_assemblage/Alimentation.jpg)
-   > ![Ports](../../Images/Photos_assemblage/microSD_USBC.jpg)
+   > ![Power](./Images/Photos_assemblage/Alimentation.jpg)
+   > ![Ports](./Images/Photos_assemblage/microSD_USBC.jpg)
 
 9. Place the knurled nut on the power button.
-   > ![KnurledNut](../../Images/Photos_assemblage/)
+   > ![KnurledNut](./Images/Photos_assemblage/)
 
 10. Install the buttons and the screen in the cover.
     > PAY ATTENTION to the placement of buttons 1 and 2!
-    > ![Cover](../../Images/Photos_assemblage/Couvercle.jpg)
+    > ![Cover](./Images/Photos_assemblage/Couvercle.jpg)
 
 11. Close the cover and insert the threaded rods.
-    > ![Rods](../../Images/Photos_assemblage/)
+    > ![Rods](./Images/Photos_assemblage/)
 
 12. Screw the threaded rods into the cover.
-    > ![Rods](../../Images/Photos_assemblage/)
+    > ![Rods](./Images/Photos_assemblage/)
 
 ## What's Next!
 
