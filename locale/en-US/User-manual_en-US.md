@@ -1,73 +1,75 @@
-## Vous voici dans le manuel de l'utilisateur !
+## User Manual
 
-Votre TrackSense peut faire bien des choses ! Vous trouverez ici comment il fonctionne.
+Welcome to your TrackSense user manual!
 
-## Présentation du boitier
+Your TrackSense can do many things! Here, you will find out how it works.
 
-![boitier](../../Images/Manuel/Boitier-1.jpg)
+## Case Overview
 
-![boitier](../../Images/Manuel/Boitier-2.jpg)
+![Case](../../Images/Manuel/Boitier-1.jpg)
 
-- Le bouton 1 sert à changer d'affichage et à lancer/arrêter un trajet
-- Le bouton 2 sert à changer d'affichage et à mettre en pause/reprendre un trajet
-- Le buzzer sert d'avertisseur d'alarme
-- L'écran sert à afficher les différentes informations
-- Le bouton d'alimentation sert à allumer/éteindre le TrackSense
-- Les sangles d'attache servent à maintenir le TrackSense
-- Le port USB-C sert au chargement de la batterie et à télécharger le code
+![Case](../../Images/Manuel/Boitier-2.jpg)
 
-## Présentation des différentes pages
+- Button 1 is used to change the display and start/stop a trip.
+- Button 2 is used to change the display and pause/resume a trip.
+- The buzzer serves as an alarm indicator.
+- The screen displays various information.
+- The power button is used to turn the TrackSense on/off.
+- The attachment straps are used to secure the TrackSense.
+- The USB-C port is used for battery charging and code download.
 
-L'écran vous affichera divers informations.
+## Overview of Different Pages
 
-- La page d'initialisation ![initialisation]()
-- La page d'accueil ![accueil]()
-- La page du trajet en cours ![trajet en cours]()
-- La page des statistiques du trajet en cours  ![stats trajet en cours]()
-- La page des statistiques en fin de trajet  ![stats fin trajet]()
+The screen will display various information.
 
-Une page ne s'affiche que si le TrackSense est dans l'état qui correspond (exemple : la page du trajet en cours ne s'affiche pas s'il n'y a pas de trajet en cours).
+- Initialization Page ![Initialization]()
+- Home Page ![Home]()
+- Ongoing Ride Page ![Ongoing Ride]()
+- Ongoing Ride Statistics Page ![Ride Stats]()
+- End of Ride Statistics Page ![End of Ride Stats]()
 
-## Fonctionnement des boutons
+A page is displayed only if the TrackSense is in the corresponding state (for example, the ongoing trip page is not displayed if there is no ongoing trip).
 
-Les boutons intéragissent de manières différentes en fonction de différentes combinaisons :
- - Bouton 1 court : Changement de page vers le haut
- - Bouton 2 court : Changement de page vers le bas
- - Bouton 1 long (2 secondes) : Démarrage d'un trajet - Arrêt d'un trajet
- - Bouton 2 long (2 secondes) : Pause d'un trajet - Reprise d'un trajet
- - Boutons 1 et 2 court : 
- - Boutons 1 et 2 long (2 secondes) : 
+## Button Operations
 
-Pour confirmer la pression courte d'un bouton, vous entendrez un bip.
-Pour confirmer la pression longue d'un bouton, vous entendrez un second bip. 
+The buttons interact differently based on various combinations:
+ - Short press of Button 1: Change page upwards.
+ - Short press of Button 2: Change page downwards.
+ - Long press of Button 1 (2 seconds): Start/Stop a trip.
+ - Long press of Button 2 (2 seconds): Pause/Resume a trip.
+ - Short press of Buttons 1 and 2: 
+ - Long press of Buttons 1 and 2 (2 seconds): 
 
-## Faire un trajet
+To confirm a short button press, you will hear a beep.
+To confirm a long button press, you will hear a second beep.
 
-Voici les étapes à suivre pour démarrer l'enregitrement d'un trajet
+## Starting a Ride
 
-### Démarrer un trajet
+Here are the steps to start recording a trip.
 
-Lorsqu'il n'y a pas de trajet en cours, il est possible de démarrer un nouveau trajet en effectuant une pression longue sur le bouton 1. 
-Le GPS s'active et un fichier pour l'enregistrement des points est créé dans la carte microSD. De plus, la puissance du Bluetooth est réduite pour augmenter l'autonomie de la batterie.
+### Starting a Ride
 
-### En cours de trajet
+When there is no ongoing trip, you can start a new trip by performing a long press on Button 1. 
+The GPS activates, and a file for recording points is created on the microSD card. Additionally, the Bluetooth power is reduced to increase battery life.
 
-Pendant votre trajet, vous pouvez afficher les pages suivantes en appuyant sur les boutons 1 ou 2 :
-- Accueil
-- Trajet en cours
-- Statistiques du trajet
+### During the Ride
 
-Pendant votre trajet, les coordonnées GPS sont enregistrées toutes les secondes dans le fichier de la carte microSD. Pour qu'un point soit accepté, il doit être distant d'au moins 10m du précédent.
+During your trip, you can display the following pages by pressing Buttons 1 or 2:
+- Home
+- Ongoing Ride
+- Ride Statistics
 
-### Terminer un trajet
+During your trip, GPS coordinates are recorded every second in the microSD card file. For a point to be accepted, it must be at least 10 meters away from the previous one.
 
-Pour terminer un trajet, vous pouvez effectuer à tout moment un appui long sur le bouton 1. Une page récapitulative de votre trajet s'affiche alors temporairement. Vous êtes ensuite rediriger vers la page d'accueil. 
-Un second fichier est créé sur la carte microSD comportant les statistiques du trajet. 
+### Finishing a Ride
 
-### Enregistrer un trajet
+To finish a trip, you can perform a long press on Button 1 at any time. A summary page of your trip is temporarily displayed. You are then redirected to the home page. 
+A second file is created on the microSD card containing trip statistics.
 
-Pour qu'un trajet s'enregistre dans votre base de données, vous devez être connecté à l'application mobile. 
-Le trajet sera envoyé automatiquement à l'application mobile.
-Si vous avez plusieurs trajets dans la carte microSD, ils seront envoyés les uns à la suite des autres.
+### Saving a Ride
 
-## Mode veille
+To save a trip in your database, you must be connected to the mobile application. 
+The trip will be automatically sent to the mobile application.
+If you have multiple trips on the microSD card, they will be sent one after the other.
+
+## Sleep Mode

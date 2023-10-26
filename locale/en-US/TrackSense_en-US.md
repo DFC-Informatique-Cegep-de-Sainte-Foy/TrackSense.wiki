@@ -1,86 +1,83 @@
-## Liste des composants
+## List of Components
 
-Vous trouverez ci-dessous la liste exhaustive des composants nécessaires. Cependant, si vous voulez plus de détails sur chaque composant, vous pouvez les trouver [ici](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/tree/main/Composants).
+Below is the comprehensive list of necessary components. However, if you want more details about each component, you can find them [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/tree/main/Composants).
 
 - 1 Lilygo T-SIM7000G 16MB
-- 1 Accéléromètre GY-87
-- 1 Écran GC9A01
-- 2 Boutons tactils TTP223B
-- 1 Buzzer SFM-27
-- 1 PCB TrackSense V1.0
-- 2 Connecteurs femelle 2.54mm 16 pins
-- 2 Connecteurs JST XH2.54 à angle droit femelle 4 pins
-- 2 Connecteurs JST XH2.54 mâle 4 pins
-- 2 Connecteurs JST XH2.54 à angle droit femelle 8 pins
-- 2 Connecteurs JST XH2.54 mâle 8 pins
-- 2 Résistances 10k&#x03A9;
-- 80g de filament pour imprimante 3D
-- 2 Rubans de velcro 20x200mm
-- 1 Batterie 18650 3000mAh 3.7V
-- 1 Carte microSD (max. 32go)
-- 4 tiges filetées M2 50mm
-- 6 Inserts filetés thermique M2 3mm
-- 2 Vis M2 4mm
-- 4 Écrous de verrouillage autobloquant M2
+- 1 GY-87 Accelerometer
+- 1 GC9A01 Screen
+- 2 TTP223B Touch Buttons
+- 1 SFM-27 Buzzer
+- 1 TrackSense V1.0 PCB
+- 2 Female 2.54mm 16-pin Connectors
+- 2 Right-Angle Female 4-pin JST XH2.54 Connectors
+- 2 Male 4-pin JST XH2.54 Connectors
+- 2 Right-Angle Female 8-pin JST XH2.54 Connectors
+- 2 Male 8-pin JST XH2.54 Connectors
+- 2 10kΩ Resistors
+- 80g of 3D Printer Filament
+- 2 Velcro Strips 20x200mm
+- 1 18650 3000mAh 3.7V Battery
+- 1 MicroSD Card (max. 32GB)
+- 4 M2 50mm Threaded Rods
+- 6 M2 3mm Thermal Threaded Inserts
+- 2 M2 4mm Screws
+- 4 M2 Self-Locking Lock Nuts
 
-> ![Composants1](../../Images/Composants/Composants_1.jpg)
-> ![Composants2](../../Images/Composants/Composants_2.jpg)
-> ![Composants3](../../Images/Composants/Composants_3.jpg)
-> ![Composants4](../../Images/Composants/Composants_4.jpg)
+> ![Components1](../../Images/Composants/Composants_1.jpg)
+> ![Components2](../../Images/Composants/Composants_2.jpg)
+> ![Components3](../../Images/Composants/Composants_3.jpg)
+> ![Components4](../../Images/Composants/Composants_4.jpg)
 
-## Soudure des composants
+## Soldering of Components
 
+## Printing Your Case
 
-## Impression de votre boitier
+## Assembly
 
+Once you have your components soldered and your case printed, you can assemble your TrackSense!
 
-## Assemblage
+To successfully assemble it, please follow the instructions below:
 
-Lorsque vous aurez vos composants soudés et votre boitier imprimé, vous pouvez assembler votre TrackSense !
+1. Install the threaded inserts in the designated locations.
+   > ![Inserts](../../Images/Photos_assemblage/)
 
-Pour réussir l'assemblage, veuillez suivre les instructions suivantes:
+2. Position the straps.
+   > ![Straps](../../Images/Photos_assemblage/Sangles.jpg)
 
-1. Mettre les inserts filets aux endroits prévus
-    > ![Inserts](../../Images/Photos_assemblage/)
+3. Attach the GPS antenna.
+   > ![GPS](../../Images/Photos_assemblage/Antenne_GPS.jpg)
 
-2. Positionner les sangles
-    > ![Sangles](../../Images/Photos_assemblage/Sangles.jpg)
+4. Attach the LTE antenna.
+   > ![LTE](../../Images/Photos_assemblage/Antenne_LTE.jpg)
 
-3. Mettre l'antenne GPS
-    > ![GPS](../../Images/Photos_assemblage/Antenne_GPS.jpg)
+5. Insert the buzzer and secure it.
+   > ![Buzzer](../../Images/Photos_assemblage/Buzzer.jpg)
 
-4. Mettre l'antenne LTE
-    > ![LTE](../../Images/Photos_assemblage/Antenne_LTE.jpg)
+6. Position the Lilygo and connect the antennas (don't forget the battery).
+   > ![Lilygo](../../Images/Photos_assemblage/Lilygo0.jpg)
+   > ![Lilygo](../../Images/Photos_assemblage/Lilygo1.jpg)
+   > ![Lilygo](../../Images/Photos_assemblage/Lilygo2.jpg)
 
-5. Insérer le buzzer et le visser
-    > ![Buzzer](../../Images/Photos_assemblage/Buzzer.jpg)
+7. Connect the PCB to the Lilygo.
+   > ![PCB](../../Images/Photos_assemblage/PCB.jpg)
 
-6. Positionner le Lilygo et brancher les antennes (n'oubliez pas la batterie)
-    > ![Lilygo](../../Images/Photos_assemblage/Lilygo0.jpg)
-    > ![Lilygo](../../Images/Photos_assemblage/Lilygo1.jpg)
-    > ![Lilygo](../../Images/Photos_assemblage/Lilygo2.jpg)
+8. Verify the power button, microSD card slot, and USB-C port.
+   > ![Power](../../Images/Photos_assemblage/Alimentation.jpg)
+   > ![Ports](../../Images/Photos_assemblage/microSD_USBC.jpg)
 
-7. Brancher le PCB sur le Lilygo
-    > ![PCB](../../Images/Photos_assemblage/PCB.jpg)
+9. Place the knurled nut on the power button.
+   > ![KnurledNut](../../Images/Photos_assemblage/)
 
-8. Vérifier le bouton d'alimentation, l'emplacement de la carte microSD et le port USB-C
-    > ![Alimentation](../../Images/Photos_assemblage/Alimentation.jpg)
-    > ![Ports](../../Images/Photos_assemblage/microSD_USBC.jpg)
+10. Install the buttons and the screen in the cover.
+    > PAY ATTENTION to the placement of buttons 1 and 2!
+    > ![Cover](../../Images/Photos_assemblage/Couvercle.jpg)
 
-9. Placer le bitognau sur le bouton d'alimentation
-    > ![Bitognau](../../Images/Photos_assemblage/)
+11. Close the cover and insert the threaded rods.
+    > ![Rods](../../Images/Photos_assemblage/)
 
-10. Installer les boutons et l'écran dans le couvercle 
-    > ATTENTION à l'emplacement des boutons 1 et 2 !
-    > ![Couvercle](../../Images/Photos_assemblage/Couvercle.jpg)
+12. Screw the threaded rods into the cover.
+    > ![Rods](../../Images/Photos_assemblage/)
 
-11. Fermer le couvercle et insérer les tiges filetées
-    > ![Tiges](../../Images/Photos_assemblage/)
+## What's Next!
 
-12. Visser les tiges filetées dans le couvercle
-    > ![Tiges](../../Images/Photos_assemblage/)
-
-
-## La suite !
-
-Vous pouvez maintenant passer à l'installation de l'application embarquée dans votre TrackSense ! [Let's Go !](./Home_en-US#2-application-embarquée)
+You can now proceed to the installation of the embedded application in your TrackSense! [Let's Go!](./Home_en-US#2-embedded-application)

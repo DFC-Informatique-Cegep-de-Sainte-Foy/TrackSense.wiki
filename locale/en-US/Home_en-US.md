@@ -1,34 +1,34 @@
-Bienvenue dans le processus de création de votre TrackSense !
+Welcome to the TrackSense creation process!
 
-En suivant les étapes suivantes, vous serez en mesure de créer votre propre GPS (et bien plus !) pour vélo qui communiquera en Bluetooth avec votre application mobile, avec une sauvegarde de vos trajets dans votre Cloud !
+By following the steps below, you will be able to create your own GPS (and much more!) for your bike, which communicates via Bluetooth with your mobile application, and stores your trips in your cloud!
 
 ## 1. TrackSense
 
-> Pour commencer, vous devez vous procurer les composants et le matériel nécessaires !
-> Vous trouverez [ici](./TrackSense_en-US) la liste des composants nécessaires ainsi que les étapes pour souder les composants et assembler votre TrackSense.
+> To begin, you need to acquire the necessary components and materials!
+> You will find [here](./TrackSense_en-US) the list of necessary components and the steps to solder the components and assemble your TrackSense.
 
-## 2. Application embarquée
+## 2. Embedded Application
 
-> Vous avez maintenant votre TrackSense terminé, il ne lui manque plus que son âme : l'application embarquée !
-> En effet, pour que votre TrackSense fonctionne, il a besoin d'un code informatique qui s'exécute. Vous trouverez toutes les étapes détaillées pour vous aider [ici](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppEmbarque/wiki/Home_en-US#procédure-dinstallation) !
+> You now have your completed TrackSense, but it's missing its soul: the embedded application!
+> In fact, for your TrackSense to work, it needs computer code to run. You will find all the detailed steps to help you [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppEmbarque/wiki/Home_en-US#installation-procedure)!
 
-## 3. Votre Cloud
+## 3. Your Cloud
 
-> Félicitations ! Vous pouvez maintenant utiliser votre TrackSense !
-> Cependant, il est intéressant de pouvoir garder vos données.
-> Celles-ci sont sauvegardées dans votre base de données. Mais pas de panique !
-> Vous trouverez toutes les étapes détaillées [ici](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_ServeurWeb/wiki/Home_en-US).
+> Congratulations! You can now use your TrackSense!
+> However, it's interesting to be able to keep your data.
+> These are saved in your database. But don't worry!
+> You will find all the detailed steps [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_ServeurWeb/wiki/Home_en-US).
 
-## 4. Application mobile
+## 4. Mobile Application
 
-> C'est persque fini !
-> Il ne reste plus qu'à installer l'application mobile !
-> Mais où se trouve-t-elle ? Comment je l'installe ?
-> La réponse se trouve [ici](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/wiki/Home_en-US).
+> It's almost finished!
+> All that's left is to install the mobile application!
+> But where is it? How do I install it?
+> The answer is [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/wiki/Home_en-US).
 
-## 5. Manuel d'utilisation
+## 5. User Manual
 
-> C'est bien beau tout ça, mais comment on utilise le TrackSense ?
-> Les boutons servent à quoi ? Est-ce qu'il fait le café ?
-> Non, il ne fait pas le café ! Mais il existe un manuel pour savoir comment l'utiliser.
-> Vous le trouverez [ici](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/wiki/User-Manual_en-US). 
+> It's all well and good, but how do you use TrackSense?
+> What are the buttons for? Does it make coffee?
+> No, it doesn't make coffee! But there is a manual to learn how to use it.
+> You will find it [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/wiki/User-Manual_en-US).
