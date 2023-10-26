@@ -23,10 +23,10 @@ Vous trouverez ci-dessous la liste exhaustive des composants nécessaires. Cepen
 - 2 Vis M2 4mm
 - 4 Écrous de verrouillage autobloquant M2
 
-> ![Composants1](./Images/Composants/Composants_1.jpg)
-> ![Composants2](./Images/Composants/Composants_2.jpg)
-> ![Composants3](./Images/Composants/Composants_3.jpg)
-> ![Composants4](./Images/Composants/Composants_4.jpg)
+> ![Composants1](../../Images/Composants/Composants_1.jpg)
+> ![Composants2](../../Images/Composants/Composants_2.jpg)
+> ![Composants3](../../Images/Composants/Composants_3.jpg)
+> ![Composants4](../../Images/Composants/Composants_4.jpg)
 
 ## Soudure des composants
 
@@ -41,46 +41,46 @@ Lorsque vous aurez vos composants soudés et votre boitier imprimé, vous pouvez
 Pour réussir l'assemblage, veuillez suivre les instructions suivantes:
 
 1. Mettre les inserts filets aux endroits prévus
-    > ![Inserts](./Images/Photos_assemblage/)
+    > ![Inserts](../../Images/Photos_assemblage/)
 
-1. Positionner les sangles
-    > ![Sangles](./Images/Photos_assemblage/Sangles.jpg)
+2. Positionner les sangles
+    > ![Sangles](../../Images/Photos_assemblage/Sangles.jpg)
 
-1. Mettre l'antenne GPS
-    > ![GPS](./Images/Photos_assemblage/Antenne_GPS.jpg)
+3. Mettre l'antenne GPS
+    > ![GPS](../../Images/Photos_assemblage/Antenne_GPS.jpg)
 
-1. Mettre l'antenne LTE
-    > ![LTE](./Images/Photos_assemblage/Antenne_LTE.jpg)
+4. Mettre l'antenne LTE
+    > ![LTE](../../Images/Photos_assemblage/Antenne_LTE.jpg)
 
-1. Insérer le buzzer et le visser
-    > ![Buzzer](./Images/Photos_assemblage/Buzzer.jpg)
+5. Insérer le buzzer et le visser
+    > ![Buzzer](../../Images/Photos_assemblage/Buzzer.jpg)
 
-1. Positionner le Lilygo et brancher les antennes (n'oubliez pas la batterie)
-    > ![Lilygo](./Images/Photos_assemblage/Lilygo0.jpg)
-    > ![Lilygo](./Images/Photos_assemblage/Lilygo1.jpg)
-    > ![Lilygo](./Images/Photos_assemblage/Lilygo2.jpg)
+6. Positionner le Lilygo et brancher les antennes (n'oubliez pas la batterie)
+    > ![Lilygo](../../Images/Photos_assemblage/Lilygo0.jpg)
+    > ![Lilygo](../../Images/Photos_assemblage/Lilygo1.jpg)
+    > ![Lilygo](../../Images/Photos_assemblage/Lilygo2.jpg)
 
-1. Brancher le PCB sur le Lilygo
-    > ![PCB](./Images/Photos_assemblage/PCB.jpg)
+7. Brancher le PCB sur le Lilygo
+    > ![PCB](../../Images/Photos_assemblage/PCB.jpg)
 
-1. Vérifier le bouton d'alimentation, l'emplacement de la carte microSD et le port USB-C
-    > ![Alimentation](./Images/Photos_assemblage/Alimentation.jpg)
-    > ![Ports](./Images/Photos_assemblage/microSD_USBC.jpg)
+8. Vérifier le bouton d'alimentation, l'emplacement de la carte microSD et le port USB-C
+    > ![Alimentation](../../Images/Photos_assemblage/Alimentation.jpg)
+    > ![Ports](../../Images/Photos_assemblage/microSD_USBC.jpg)
 
-1. Placer le bitognau sur le bouton d'alimentation
-    > ![Bitognau](./Images/Photos_assemblage/)
+9. Placer le bitognau sur le bouton d'alimentation
+    > ![Bitognau](../../Images/Photos_assemblage/)
 
-1. Installer les boutons et l'écran dans le couvercle 
+10. Installer les boutons et l'écran dans le couvercle 
     > ATTENTION à l'emplacement des boutons 1 et 2 !
-    > ![Couvercle](./Images/Photos_assemblage/Couvercle.jpg)
+    > ![Couvercle](../../Images/Photos_assemblage/Couvercle.jpg)
 
-1. Fermer le couvercle et insérer les tiges filetées
-    > ![Tiges](./Images/Photos_assemblage/)
+11. Fermer le couvercle et insérer les tiges filetées
+    > ![Tiges](../../Images/Photos_assemblage/)
 
-1. Visser les tiges filetées dans le couvercle
-    > ![Tiges](./Images/Photos_assemblage/)
+12. Visser les tiges filetées dans le couvercle
+    > ![Tiges](../../Images/Photos_assemblage/)
 
 
 ## La suite !
 
-Vous pouvez maintenant passer à l'installation de l'application embarquée dans votre TrackSense ! [Let's Go !](./Home#2-application-embarquée)
+Vous pouvez maintenant passer à l'installation de l'application embarquée dans votre TrackSense ! [Let's Go !](./Home_en-US#2-application-embarquée)

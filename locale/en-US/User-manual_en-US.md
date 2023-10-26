@@ -4,9 +4,9 @@ Votre TrackSense peut faire bien des choses ! Vous trouverez ici comment il fonc
 
 ## Présentation du boitier
 
-![boitier](./Images/Manuel/Boitier-1.jpg)
+![boitier](../../Images/Manuel/Boitier-1.jpg)
 
-![boitier](./Images/Manuel/Boitier-2.jpg)
+![boitier](../../Images/Manuel/Boitier-2.jpg)
 
 - Le bouton 1 sert à changer d'affichage et à lancer/arrêter un trajet
 - Le bouton 2 sert à changer d'affichage et à mettre en pause/reprendre un trajet
