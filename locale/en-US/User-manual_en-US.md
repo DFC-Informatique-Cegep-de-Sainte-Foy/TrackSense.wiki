@@ -4,11 +4,11 @@ Welcome to your TrackSense user manual!
 
 Your TrackSense can do many things! Here, you will find out how it works.
 
-## Case Overview
+## Box Overview
 
-![Case](../../Images/Manuel/Boitier-1.jpg)
+![Box](./Images/Manuel/Boitier-1.jpg)
 
-![Case](../../Images/Manuel/Boitier-2.jpg)
+![Box](./Images/Manuel/Boitier-2.jpg)
 
 - Button 1 is used to change the display and start/stop a trip.
 - Button 2 is used to change the display and pause/resume a trip.
