@@ -30,9 +30,14 @@ Vous trouverez ci-dessous la liste exhaustive des composants nécessaires. Cepen
 
 ## Soudure des composants
 
+> ![Soudure acceleromètre](./Images/Soudure/Accelerometre.jpg)
+> ![Soudure ecran](./Images/Soudure/Ecran.jpg)
+> ![Soudure bouttons](./Images/Soudure/Bouttons.jpg)
 
 ## Impression de votre boitier
 
+> ![Impression recto](./Images/Impression/Ensemble_0.jpg)
+> ![Impression verso](./Images/Impression/Ensemble_1.jpg)
 
 ## Assemblage
 
@@ -41,7 +46,15 @@ Lorsque vous aurez vos composants soudés et votre boitier imprimé, vous pouvez
 Pour réussir l'assemblage, veuillez suivre les instructions suivantes:
 
 1. Mettre les inserts filets aux endroits prévus
-    > ![Inserts](./Images/Photos_assemblage/)
+    > ![Inserts](./Images/Photos_assemblage/Insert_Couvercle.jpg)
+    > ![Inserts](./Images/Photos_assemblage/Insert_Boitier.jpg)
+
+1. Visser les tiges filetées (garder suffisament de longueur)
+    > ![Sangles](./Images/Photos_assemblage/Tiges.jpg)
+
+1. Installer les boutons et l'écran dans le couvercle 
+    > ATTENTION à l'emplacement des boutons 1 et 2 !
+    > ![Couvercle](./Images/Photos_assemblage/Couvercle.jpg)
 
 1. Positionner les sangles
     > ![Sangles](./Images/Photos_assemblage/Sangles.jpg)
@@ -55,30 +68,27 @@ Pour réussir l'assemblage, veuillez suivre les instructions suivantes:
 1. Insérer le buzzer et le visser
     > ![Buzzer](./Images/Photos_assemblage/Buzzer.jpg)
 
+1. Insérer le PCB dans les tiges filetées et brancher les connecteurs
+    > ![PCB](./Images/Photos_assemblage/PCB_1.jpg)
+    > ![PCB](./Images/Photos_assemblage/PCB_2.jpg)
+
 1. Positionner le Lilygo et brancher les antennes (n'oubliez pas la batterie)
-    > ![Lilygo](./Images/Photos_assemblage/Lilygo0.jpg)
-    > ![Lilygo](./Images/Photos_assemblage/Lilygo1.jpg)
-    > ![Lilygo](./Images/Photos_assemblage/Lilygo2.jpg)
+    > ![Lilygo](./Images/Photos_assemblage/Lilygo_0.jpg)
+    > ![Lilygo](./Images/Photos_assemblage/Lilygo_1.jpg)
+    > ![Lilygo](./Images/Photos_assemblage/Lilygo_2.jpg)
 
-1. Brancher le PCB sur le Lilygo
-    > ![PCB](./Images/Photos_assemblage/PCB.jpg)
+1. Fermer le boitier en laissant en faisant passer les tiges dans les trous prévus
+    > ![Fermeture](./Images/Photos_assemblage/Fermeture_1.jpg)
+    > ![Fermeture](./Images/Photos_assemblage/Fermeture_2.jpg)
 
-1. Vérifier le bouton d'alimentation, l'emplacement de la carte microSD et le port USB-C
-    > ![Alimentation](./Images/Photos_assemblage/Alimentation.jpg)
-    > ![Ports](./Images/Photos_assemblage/microSD_USBC.jpg)
+1. Visser les écrous de fermeture
+    > ![Écrous](./Images/Photos_assemblage/Ecrous.jpg)
 
 1. Placer le bitognau sur le bouton d'alimentation
-    > ![Bitognau](./Images/Photos_assemblage/)
+    > ![Bitognau](./Images/Photos_assemblage/Bitognau.jpg)
 
-1. Installer les boutons et l'écran dans le couvercle 
-    > ATTENTION à l'emplacement des boutons 1 et 2 !
-    > ![Couvercle](./Images/Photos_assemblage/Couvercle.jpg)
-
-1. Fermer le couvercle et insérer les tiges filetées
-    > ![Tiges](./Images/Photos_assemblage/)
-
-1. Visser les tiges filetées dans le couvercle
-    > ![Tiges](./Images/Photos_assemblage/)
+1. Positionner ensuite la carte microSD... Et voilà !
+    > ![Bitognau](./Images/Photos_assemblage/MicroSD.jpg)
 
 
 ## La suite !
