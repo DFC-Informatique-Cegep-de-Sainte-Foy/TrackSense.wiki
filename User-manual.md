@@ -20,11 +20,26 @@ Votre TrackSense peut faire bien des choses ! Vous trouverez ici comment il fonc
 
 L'écran vous affichera divers informations.
 
-- La page d'initialisation ![initialisation]()
-- La page d'accueil ![accueil]()
-- La page du trajet en cours ![trajet en cours]()
-- La page des statistiques du trajet en cours  ![stats trajet en cours]()
-- La page des statistiques en fin de trajet  ![stats fin trajet]()
+- La page d'initialisation
+
+![initialisation](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/assets/97980855/f7dc3331-50f7-420f-9001-b68f1e703622)
+
+- La page d'accueil
+
+![accueil](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/assets/97980855/3e4cce79-9b63-4ad9-8123-a38123c8b674)
+
+- La page du trajet en cours
+
+![trajet en cours](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/assets/97980855/3771425a-94ad-4c07-abc3-8182a9eb2c59)
+
+- La page des statistiques du trajet en cours
+
+![stats trajet en cours](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/assets/97980855/69bc5ac9-1643-4a7c-b09f-c9ac493e877f)
+
+- La page des statistiques en fin de trajet
+
+![stats fin trajet](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/assets/97980855/456b7157-f45d-490f-b5dc-4c3dba9d6fb8)
+
 
 Une page ne s'affiche que si le TrackSense est dans l'état qui correspond (exemple : la page du trajet en cours ne s'affiche pas s'il n'y a pas de trajet en cours).
 
