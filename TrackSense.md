@@ -32,7 +32,7 @@ Vous trouverez ci-dessous la liste exhaustive des composants nécessaires. Cepen
 
 Vous pouvez commander le PCB sur le site [JLCPCB](https://jlcpcb.com/). Pour ce faire, vous devez télécharger le fichier [Gerber (.zip)](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/blob/main/Composants/PCB/V1.0/Gerber_PCB_TrackSense_Big_115.54X36mm_V1.0_ExportV1.1.zip) et le téléverser sur le site. Vous pouvez ensuite choisir les options suivantes: 
 
-> ![Paramètres commande PCB sur JLCPCB](./Images/Manuel/Paramètres_Commande_PCB_sur_JLCPCB.png)
+> ![Paramètres commande PCB sur JLCPCB](./Images/Manuel/Parametres_Commande_PCB_sur_JLCPCB.png)
 
 Il faudra ensuite attendre quelques jours pour recevoir votre PCB. Il sera fabriqué et assemblé par JLCPCB en Chine.
 
