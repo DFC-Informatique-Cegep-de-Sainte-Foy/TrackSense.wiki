@@ -86,3 +86,5 @@ Le trajet sera envoyé automatiquement à l'application mobile.
 Si vous avez plusieurs trajets dans la carte microSD, ils seront envoyés les uns à la suite des autres.
 
 ## Mode veille
+
+Si aucun bouton n'est pressé pendant 5 minutes, le TrackSense entrera en mode veille. L'écran s'éteindra, et le GPS sera désactivé. Le TrackSense restera dans cet état jusqu'à ce qu'un bouton soit pressé.
