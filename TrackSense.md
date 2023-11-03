@@ -28,6 +28,14 @@ Vous trouverez ci-dessous la liste exhaustive des composants nécessaires. Cepen
 > ![Composants3](./Images/Composants/Composants_3.jpg)
 > ![Composants4](./Images/Composants/Composants_4.jpg)
 
+## Commande du PCB
+
+Vous pouvez commander le PCB sur le site [JLCPCB](https://jlcpcb.com/). Pour ce faire, vous devez télécharger le fichier [Gerber (.zip)](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/blob/main/Composants/PCB/V1.0/Gerber_PCB_TrackSense_Big_115.54X36mm_V1.0_ExportV1.1.zip) et le téléverser sur le site. Vous pouvez ensuite choisir les options suivantes: 
+
+> ![Paramètres commande PCB sur JLCPCB](./Images/Manuel/Paramètres_Commande_PCB_sur_JLCPCB.png)
+
+Il faudra ensuite attendre quelques jours pour recevoir votre PCB. Il sera fabriqué et assemblé par JLCPCB en Chine.
+
 ## Soudure des composants
 
 > ![Soudure acceleromètre](./Images/Soudure/Accelerometre.jpg)
@@ -35,6 +43,8 @@ Vous trouverez ci-dessous la liste exhaustive des composants nécessaires. Cepen
 > ![Soudure bouttons](./Images/Soudure/Bouttons.jpg)
 
 ## Impression de votre boitier
+
+Télécharger les fichiers se trouvant dans le dossier [Boitier](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/tree/main/Composants/Boitier/V1.0) et les imprimer avec votre imprimante 3D.
 
 > ![Impression recto](./Images/Impression/Ensemble_0.jpg)
 > ![Impression verso](./Images/Impression/Ensemble_1.jpg)
@@ -49,45 +59,45 @@ Pour réussir l'assemblage, veuillez suivre les instructions suivantes:
     > ![Inserts](./Images/Photos_assemblage/Insert_Couvercle.jpg)
     > ![Inserts](./Images/Photos_assemblage/Insert_Boitier.jpg)
 
-1. Visser les tiges filetées (garder suffisament de longueur)
+2. Visser les tiges filetées (garder suffisament de longueur)
     > ![Sangles](./Images/Photos_assemblage/Tiges.jpg)
 
-1. Installer les boutons et l'écran dans le couvercle 
+3. Installer les boutons et l'écran dans le couvercle 
     > ATTENTION à l'emplacement des boutons 1 et 2 !
     > ![Couvercle](./Images/Photos_assemblage/Couvercle.jpg)
 
-1. Positionner les sangles
+4. Positionner les sangles
     > ![Sangles](./Images/Photos_assemblage/Sangles.jpg)
 
-1. Mettre l'antenne GPS
+5. Mettre l'antenne GPS
     > ![GPS](./Images/Photos_assemblage/Antenne_GPS.jpg)
 
-1. Mettre l'antenne LTE
+6. Mettre l'antenne LTE
     > ![LTE](./Images/Photos_assemblage/Antenne_LTE.jpg)
 
-1. Insérer le buzzer et le visser
+7. Insérer le buzzer et le visser
     > ![Buzzer](./Images/Photos_assemblage/Buzzer.jpg)
 
-1. Insérer le PCB dans les tiges filetées et brancher les connecteurs
+8. Insérer le PCB dans les tiges filetées et brancher les connecteurs
     > ![PCB](./Images/Photos_assemblage/PCB_1.jpg)
     > ![PCB](./Images/Photos_assemblage/PCB_2.jpg)
 
-1. Positionner le Lilygo et brancher les antennes (n'oubliez pas la batterie)
+9. Positionner le Lilygo et brancher les antennes (n'oubliez pas la batterie)
     > ![Lilygo](./Images/Photos_assemblage/Lilygo_0.jpg)
     > ![Lilygo](./Images/Photos_assemblage/Lilygo_1.jpg)
     > ![Lilygo](./Images/Photos_assemblage/Lilygo_2.jpg)
 
-1. Fermer le boitier en laissant en faisant passer les tiges dans les trous prévus
+10. Fermer le boitier en laissant en faisant passer les tiges dans les trous prévus
     > ![Fermeture](./Images/Photos_assemblage/Fermeture_1.jpg)
     > ![Fermeture](./Images/Photos_assemblage/Fermeture_2.jpg)
 
-1. Visser les écrous de fermeture
+11. Visser les écrous de fermeture
     > ![Écrous](./Images/Photos_assemblage/Ecrous.jpg)
 
-1. Placer le bitognau sur le bouton d'alimentation
+12. Placer le bitognau sur le bouton d'alimentation
     > ![Bitognau](./Images/Photos_assemblage/Bitognau.jpg)
 
-1. Positionner ensuite la carte microSD... Et voilà !
+13. Positionner ensuite la carte microSD... Et voilà !
     > ![Bitognau](./Images/Photos_assemblage/MicroSD.jpg)
 
 
