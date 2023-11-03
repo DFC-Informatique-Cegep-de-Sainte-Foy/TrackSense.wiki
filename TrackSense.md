@@ -95,10 +95,10 @@ Pour réussir l'assemblage, veuillez suivre les instructions suivantes:
     > ![Écrous](./Images/Photos_assemblage/Ecrous.jpg)
 
 12. Placer le bitognau sur le bouton d'alimentation
-    > ![Bitognau](./Images/Photos_assemblage/Bitognau.jpg)
+    > ![Bitoniau](./Images/Photos_assemblage/Bitoniau.jpg)
 
 13. Positionner ensuite la carte microSD... Et voilà !
-    > ![Bitognau](./Images/Photos_assemblage/MicroSD.jpg)
+    > ![Bitoniau](./Images/Photos_assemblage/MicroSD.jpg)
 
 
 ## La suite !
