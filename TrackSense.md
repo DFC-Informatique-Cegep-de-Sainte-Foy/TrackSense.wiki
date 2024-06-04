@@ -2,13 +2,12 @@
 
 Vous trouverez ci-dessous la liste exhaustive des composants nécessaires. Cependant, si vous voulez plus de détails sur chaque composant, vous pouvez les trouver [ici](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/TrackSense/tree/main/Composants).
 
-- 1 Lilygo T-SIM7000G 16MB
+- 1 Lilygo T-SIM7600G 16MB
 - 1 Accéléromètre GY-87
-- 1 Écran GC9A01
-- 2 Boutons tactils TTP223B
+- 1 Écran GC9A01 + CST816S (Capteur Tactile Capactitf)
 - 1 Buzzer SFM-27
-- 1 PCB TrackSense V1.0
-- 2 Connecteurs femelle 2.54mm 16 pins
+- 1 PCB TrackSense V1.1
+- 2 Connecteurs femelle 2.54mm 15 pins
 - 2 Connecteurs JST XH2.54 à angle droit femelle 4 pins
 - 2 Connecteurs JST XH2.54 mâle 4 pins
 - 2 Connecteurs JST XH2.54 à angle droit femelle 8 pins
