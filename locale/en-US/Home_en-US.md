@@ -10,21 +10,21 @@ By following the steps below, you will be able to create your own GPS (and much 
 ## 2. Embedded Application
 
 > You now have your completed TrackSense, but it's missing its soul: the embedded application!
-> In fact, for your TrackSense to work, it needs computer code to run. You will find all the detailed steps to help you [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppEmbarque/wiki/Home_en-US#installation-procedure)!
+> In fact, for your TrackSense to work, it needs computer code to run. You will find all the detailed steps to help you [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_TrackSense_AppEmbarque/wiki/Home_en-US#installation-procedure)!
 
 ## 3. Your Cloud
 
 > Congratulations! You can now use your TrackSense!
 > However, it's interesting to be able to keep your data.
 > These are saved in your database. But don't worry!
-> You will find all the detailed steps [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_ServeurWeb/wiki/Home_en-US).
+> You will find all the detailed steps [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_TrackSense_ServeurWeb/wiki/Home_en-US).
 
 ## 4. Mobile Application
 
 > It's almost finished!
 > All that's left is to install the mobile application!
 > But where is it? How do I install it?
-> The answer is [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_E23_4394_TrackSense_AppMobile/wiki/Home_en-US).
+> The answer is [here](https://github.com/DFC-Informatique-Cegep-de-Sainte-Foy/420-W57-SF_TrackSense_AppMobile/wiki/Home_en-US).
 
 ## 5. User Manual
 
